@@ -1,75 +1,38 @@
-House Price Prediction using Multiple Linear Regression (From Scratch)
+# 🏡 House Price Prediction using Linear Regression from Scratch
 
-Overview
-
-This project implements Multiple Linear Regression from scratch using Python and NumPy to predict California house prices.
-
-Instead of using Scikit-learn's "LinearRegression" model, the entire learning algorithm—including gradient descent, weight updates, and predictions—was implemented manually to gain a deeper understanding of how machine learning works internally.
-
-Features
-
-- Multiple Linear Regression implemented from scratch
-- Gradient Descent optimization
-- Data preprocessing
-- Missing value handling
-- Feature Scaling using StandardScaler
-- Train/Test Split
-- House Price Prediction
-- Model Evaluation using R² Score
-
-Dataset
-
-- California Housing Dataset
-
-Technologies Used
-
-- Python
-- NumPy
-- Pandas
-- Matplotlib
-- Scikit-learn (Dataset, StandardScaler, Train-Test Split, Evaluation)
-
-Results
-
-- R² Score: 0.63
-
-Project Structure
-
-House-Price-Prediction/
-│── House Price Prediction.ipynb
-│── README.md
-└── requirements.txt
-
-Installation
-
-git clone https://github.com/YOUR_USERNAME/House-Price-Prediction.git
-
-cd House-Price-Prediction
-
-pip install -r requirements.txt
-
-What I Learned
-
-- Multiple Linear Regression
-- Gradient Descent
-- Vectorized NumPy Operations
-- Feature Scaling
-- Data Preprocessing
-- Model Evaluation using R² Score
-- Building a Machine Learning model without relying on Scikit-learn's implementation
-
-Future Improvements
-
-- Ridge Regression
-- Lasso Regression
-- Polynomial Regression
-- Decision Trees
-- Random Forests
-
-Author
-
-Mohammad Fawaz Mughal
+A clean, minimalist implementation of **Multiple Linear Regression built completely from scratch** using NumPy and Pandas. This project demonstrates the core mathematical mechanics of machine learning—such as Gradient Descent and Feature Scaling—without relying on high-level libraries like Scikit-learn for model training.
 
 ---
 
-⭐ If you found this project interesting, consider giving it a star!
+## 🚀 Features & Implementation Details
+
+*   **From-Scratch Implementation:** Built the entire Linear Regression model, cost function, and gradient descent optimization using vectorized operations.
+*   **Feature Scaling:** Implemented z-score normalization to ensure faster and more stable gradient descent convergence.
+*   **Vectorization:** Leveraged matrix multiplication via NumPy to handle multi-feature computations efficiently.
+*   **Evaluation:** Evaluated the final model performance using the R² (Coefficient of Determination) metric.
+
+---
+
+## 📊 Results
+
+The model achieves a solid baseline performance on the dataset:
+*   **$R^2$ Score:** `0.63`
+
+---
+
+## 🛠️ Tech Stack & Dependencies
+
+*   **Languages:** Python
+*   **Core Math & Data:** NumPy, Pandas
+*   **Visualization:** Matplotlib
+*   **Helper Tools (Preprocessing/Evaluation Utilities):** Scikit-learn (`StandardScaler`, `train_test_split`, `r2_score`)
+
+---
+
+## 📂 Project Structure
+
+```text
+House-Price-Prediction/
+│── House Price Prediction.ipynb   # Main Jupyter Notebook with code & analysis
+│── README.md                      # Project documentation
+└── requirements.txt               # List of project dependencies
